@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background: #111;
+  padding: 20px 0;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+header nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+header nav a:hover {
+  color: #ff4d4d;
+}
+
+.hero {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.hero p {
+  margin-bottom: 20px;
+}
+.hero button {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.hero button:hover {
+  transform: scale(1.05);
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 0;
+}
+.cards .card {
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.cards .card button {
+  margin-top: 15px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+}
+form input,
+form select,
+form textarea {
+  padding: 12px;
+}
+form button {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 15px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cards {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
+/*# sourceMappingURL=sm.css.map */
